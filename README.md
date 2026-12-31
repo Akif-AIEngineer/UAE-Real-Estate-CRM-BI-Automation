@@ -13,9 +13,9 @@ An end-to-end business automation and analytics system designed for a UAE luxury
 - **Looker Studio** (Interactive CEO Dashboard)
 
 ## Key Workflows Included
-1. **VIP Lead Routing (`81259.jpg`):** Custom Webhook -> Router with two filtered routes: `VIP_Clients_Only` (Google Sheets `Add a row`) and `VIP_Email_Alert` (Gmail `Send an email`).
-2. **Webhook-to-HTTP POST Integration (`81266.jpg`, `81268.jpg`):** Sends JSON payload via `HTTP POST` to `jsonplaceholder.typicode.com/posts` and parses response (`Status Code: 201`, sample UAE payload: `Ahmed | Abu Dhabi | 85000`).
-3. **Multi-App CRM Sync (`81846.jpg`):** `Integration Webhooks` scenario routing leads to Google Sheets, HubSpot CRM (`Create or Update a Contact`), and Gmail in parallel.
+1. **VIP Lead Routing:** Custom Webhook -> Router with two filtered routes: `VIP_Clients_Only` (Google Sheets `Add a row`) and `VIP_Email_Alert` (Gmail `Send an email`).
+2. **Webhook-to-HTTP POST Integration:** Sends JSON payload via `HTTP POST` to `jsonplaceholder.typicode.com/posts` and parses response (`Status Code: 201`, sample UAE payload: `Ahmed | Abu Dhabi | 85000`).
+3. **Multi-App CRM Sync:** `Integration Webhooks` scenario routing leads to Google Sheets, HubSpot CRM (`Create or Update a Contact`), and Gmail in parallel.
 
 ## Live Demo Highlights (66-Sec Screen Recording)
 - **Lead Capture:** Submitted test lead (`KHALID AL ZAABI` — `Yas Island 4BHK Villa - 4.5M AED`) via HubSpot Form.
@@ -27,7 +27,7 @@ An end-to-end business automation and analytics system designed for a UAE luxury
 - **Demo Video Link:** *(Add uploaded Google Drive / YouTube Unlisted link in the repository About Website field)*
 
 ## Workflow Screenshots
-![VIP Lead Routing](81259.jpg)
-![HTTP POST Flow](81266.jpg)
-![HTTP POST Output 201](81268.jpg)
-![Multi-App HubSpot CRM Sync](81846.jpg)
+![VIP Lead Routing](Screenshot_20261212_204442.jpg)
+![HTTP POST Flow](Screenshot_20261212_205101.jpg)
+![HTTP POST Output 201](Screenshot_20261212_205118.jpg)
+![Multi-App HubSpot CRM Sync](Screenshot_20261216_211023.jpg)
